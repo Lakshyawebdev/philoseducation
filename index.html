@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A.S. Philos NexGen — The Ultimate Educational Experience</title>
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- HIDDEN REUSABLE DUBAI SKYLINE SVG DICTIONARY -->
+<svg style="display:none;">
+    <defs>
+        <g id="dubai-skyline-path">
+            <circle cx="150" cy="280" r="90" fill="none" stroke="currentColor" stroke-width="4"/>
+            <circle cx="150" cy="280" r="10" />
+            <line x1="150" y1="190" x2="150" y2="370" stroke="currentColor" stroke-width="2"/>
+            <line x1="60" y1="280" x2="240" y2="280" stroke="currentColor" stroke-width="2"/>
+            <line x1="86" y1="216" x2="214" y2="344" stroke="currentColor" stroke-width="2"/>
+            <line x1="86" y1="344" x2="214" y2="216" stroke="currentColor" stroke-width="2"/>
+            <polygon points="140,280 160,280 180,390 120,390" />
+            <path d="M 320 390 L 320 100 L 325 100 Q 380 250 325 390 Z"/>
+            <ellipse cx="322" cy="110" rx="15" ry="4" />
+            <path d="M 500 280 C 560 280 560 380 500 380 C 440 380 440 280 500 280 Z M 500 310 C 475 310 475 350 500 350 C 525 350 525 310 500 310 Z" fill-rule="evenodd" />
+            <rect x="745" y="40" width="10" height="350" />
+            <rect x="735" y="150" width="30" height="240" />
+            <rect x="725" y="220" width="50" height="170" />
+            <rect x="710" y="280" width="80" height="110" />
+            <rect x="690" y="340" width="120" height="50" />
+            <line x1="750" y1="0" x2="750" y2="40" stroke="currentColor" stroke-width="2"/>
+        </g>
+    </defs>
+</svg>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+<div class="ambient"></div>
+
+<header>
+    <div class="nav-content">
+        <a href="#" class="nav-brand"><img src="Images/philos.png" alt="A.S. Philos NexGen Learning UAE"></a>
+        <ul class="nav-links">
+            <li><a href="#features">Ecosystem</a></li>
+            <li><a href="#curriculum">Placements</a></li>
+            <li><a href="#founder-message">Founder</a></li>
+            <li><a href="#admissions" class="btn-apply">Apply Now</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+    <a href="#features">Ecosystem</a>
+    <a href="#curriculum">Placements</a>
+    <a href="#founder-message">Founder</a>
+    <a href="#admissions">Apply Now</a>
+</div>
+
+<!-- START OF SEAMLESS GLASS AREA -->
+<div class="glass-surface" style="background: #fff;">
+    <div class="glass-blob blob-1"></div>
+    <div class="glass-blob blob-2"></div>
+    
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-watermark">UAE</div>
+        <div class="hero-skyline">
+            <svg viewBox="0 0 1000 400" preserveAspectRatio="xMidYMax meet" style="width: 100%; height: 100%;" fill="currentColor">
+                <rect x="-2000" y="390" width="5000" height="10"/>
+                <use href="#dubai-skyline-path"></use>
+            </svg>
+        </div>
+
+        <div class="container reveal">
+            <h1>Small classes.<br><span class="hero-accent-text">Extraordinary futures.</span></h1>
+            <p>Pro-level focus. Real-time skill analytics. Brilliant academic trajectories — one student at a time.</p>
+            <div class="hero-links">
+                <a href="#admissions" class="btn-primary btn-shimmer">Apply Now</a>
+                <a href="#features" class="btn-ghost">Explore the ecosystem ›</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS PART -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="reveal">
+                    <div class="stat-num" data-count="9">0</div>
+                    <div class="stat-label">Avg. Class Size</div>
+                </div>
+                <div class="reveal delay-1">
+                    <div class="stat-num" data-count="97" data-suffix="%">0</div>
+                    <div class="stat-label">University Offer Rate</div>
+                </div>
+                <div class="reveal delay-2">
+                    <div class="stat-num" data-count="12" data-suffix="+">0</div>
+                    <div class="stat-label">Partner Universities</div>
+                </div>
+                <div class="reveal delay-3">
+                    <div class="stat-num" data-count="600" data-suffix="+">0</div>
+                    <div class="stat-label">Students Mentored</div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+<!-- END OF SEAMLESS GLASS AREA -->
+
+<!-- FEATURES (ARABESQUE PATTERN) -->
+<section class="features-section arabesque-pattern" id="features">
+    <div class="container">
+        <div class="section-head reveal">
+            <div class="eyebrow">The Ecosystem</div>
+            <h2 class="section-title">Built for steady, relentless growth.</h2>
+            <p class="section-sub">Every part of the experience is designed around one student at a time.</p>
+        </div>
+
+        <div class="bento-grid">
+            <div class="bento-card reveal">
+                <div class="bento-icon">🛡️</div>
+                <h3>Total Care Protocol.</h3>
+                <p>Monitored physical and digital environments protecting student development entirely.</p>
+                <div class="learn-more">Learn more ›</div>
+            </div>
+            <div class="bento-card reveal delay-1">
+                <div class="bento-icon">📈</div>
+                <h3>Clear Analytics.</h3>
+                <p>Continuous skill measurements tracking real-time retention, stress-free.</p>
+                <div class="learn-more">Learn more ›</div>
+            </div>
+            <div class="bento-card reveal delay-2">
+                <div class="bento-icon">👨‍🏫</div>
+                <h3>Expert Mentors.</h3>
+                <p>Highly credentialed academics driving deep, interactive modules.</p>
+                <div class="learn-more">Learn more ›</div>
+            </div>
+            <div class="bento-card reveal delay-3">
+                <div class="bento-icon">✨</div>
+                <h3>Hybrid Spaces.</h3>
+                <p>Seamless shifting between residential comfort and our physical studios.</p>
+                <div class="learn-more">Learn more ›</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PLACEMENTS -->
+<section class="logos-section" id="curriculum">
+    <div class="container">
+        <div class="section-head reveal">
+            <div class="eyebrow">Global Placements</div>
+            <h2 class="section-title">Where our students go next.</h2>
+            <p class="section-sub">Our graduates carry their acceptance letters to some of the most respected universities in the world and across Dubai.</p>
+        </div>
+    </div>
+
+    <div class="marquee-wrap reveal">
+        <div class="marquee-track">
+            <div class="logo-box"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harvard_University_logo.svg" alt="Harvard University"></div>
+            <div class="logo-box"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Seal_of_Leland_Stanford_Junior_University.svg" alt="Stanford University"></div>
+            <div class="logo-box"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Oxford-University-Circlet.svg" alt="University of Oxford"></div>
+            <div class="logo-box"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/MIT_logo_2003-2023.svg" alt="MIT"></div>
+            <div class="logo-box"><img src="Images/University_of_Toronto.svg" alt="University of Toronto"></div>
+            <div class="logo-box"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/UPenn_shield_with_banner.svg" alt="University of Pennsylvania"></div>
+            <div class="logo-box"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Monash_University_logo.svg" alt="Monash University"></div>
+            <div class="logo-box"><img src="Images/Australian_National_University.svg" alt="Australian National University"></div>
+            <!-- Duplicated for seamless scrolling -->
+            <div class="logo-box"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harvard_University_logo.svg" alt="Harvard University"></div>
+            <div class="logo-box"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Seal_of_Leland_Stanford_Junior_University.svg" alt="Stanford University"></div>
+            <div class="logo-box"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Oxford-University-Circlet.svg" alt="University of Oxford"></div>
+            <div class="logo-box"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/MIT_logo_2003-2023.svg" alt="MIT"></div>
+            <div class="logo-box"><img src="Images/University_of_Toronto.svg" alt="University of Toronto"></div>
+            <div class="logo-box"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/UPenn_shield_with_banner.svg" alt="University of Pennsylvania"></div>
+            <div class="logo-box"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Monash_University_logo.svg" alt="Monash University"></div>
+            <div class="logo-box"><img src="Images/Australian_National_University.svg" alt="Australian National University"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <p class="section-sub" style="text-align:center; margin-bottom:24px; font-weight:600; color:var(--text-primary);">Our Dubai Campus Partners</p>
+        <div class="logo-grid-static">
+            <div class="logo-box reveal"><img src="Images/Canadian University Dubai Logo Vector.svg" alt="Canadian University Dubai"></div>
+            <div class="logo-box reveal delay-1"><img src="Images/University_of_Toronto.svg" alt="University of Toronto"></div>
+            <div class="logo-box reveal delay-2"><img src="Images/University_of_Oxford.svg" alt="University of Oxford"></div>
+            <div class="logo-box reveal delay-3"><img src="Images/University_of_Michigan.svg" alt="University of Michigan"></div>
+            <div class="logo-box reveal"><img src="Images/Australian_National_University.svg" alt="Australian National University"></div>
+            <div class="logo-box reveal delay-1"><img src="Images/University_of_Cambridge.svg" alt="Charles University"></div>
+            <div class="logo-box reveal delay-2"><img src="Images/University_of_Edinburgh.svg" alt="University of Edinburgh"></div>
+            <div class="logo-box reveal delay-3"><img src="Images/Yale_University.svg" alt="Yale University"></div>
+        </div>
+    </div>
+</section>
+
+<!-- PREMIUM FOUNDER MESSAGE WITH DUBAI ANIMATIONS -->
+<section class="founder-section reveal" id="founder-message">
+    
+    <div class="founder-watermark">DUBAI</div>
+    <div class="dubai-skyline-bg">
+        <svg viewBox="0 0 1000 400" preserveAspectRatio="xMidYMax meet" style="width: 100%; height: 100%;" fill="currentColor">
+            <rect x="-2000" y="390" width="5000" height="10"/>
+            <use href="#dubai-skyline-path"></use>
+        </svg>
+    </div>
+
+    <div class="container">
+        <div class="founder-card">
+            
+            <div class="founder-header">
+                <div class="founder-badge">Message from the Founder</div>
+                <h2 class="founder-title">
+                    Welcome to <br><span class="founder-highlight">Philos Academy UAE</span>
+                </h2>
+                <blockquote class="founder-quote">
+                    "Our hallmark lies in delivering individualized, customized learning pathways, tailored to meet each student's unique needs and aspirations."
+                </blockquote>
+            </div>
+
+            <div class="founder-body">
+                <p>I am delighted to welcome you to the website of <strong>Philos Academy UAE</strong>, offering both online and offline schooling.</p>
+
+                <p>At Philos Academy, we are powered by a team of passionate and forward-thinking subject experts dedicated to nurturing the overall development of students. We focus on developing essential skills that transform learners into confident, independent thinkers driven by curiosity and enquiry.</p>
+
+                <p>The word <em>Philos</em>, derived from Greek, reflects our mission—to empower and strengthen students through skill-based education. We offer a wide range of internationally recognized curricula, including British, American, International Baccalaureate (IB), and Indian (CBSE), guiding our students toward outstanding academic achievement.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS (NOW WITH DUBAI ELEMENTS) -->
+<section class="testimonials-section arabesque-pattern" id="testimonials">
+    
+    <!-- New "EMIRATES" Testimonials Watermark -->
+    <div class="testimonial-watermark">EMIRATES</div>
+    
+    <!-- New Mirrored Skyline for Testimonials -->
+    <div class="testimonial-skyline">
+        <svg viewBox="0 0 1000 400" preserveAspectRatio="xMidYMax meet" style="width: 100%; height: 100%;" fill="currentColor">
+            <rect x="-2000" y="390" width="5000" height="10"/>
+            <use href="#dubai-skyline-path"></use>
+        </svg>
+    </div>
+
+    <div class="container">
+        <div class="section-head reveal">
+            <div class="eyebrow">Testimonials</div>
+            <h2 class="section-title">Hear our students speak.</h2>
+        </div>
+        
+        <div class="test-grid">
+            <div class="test-card reveal">
+                <div class="video-frame">
+                    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Mahalaxmi's Trajectory" allowfullscreen></iframe>
+                </div>
+                <h4>Mahalaxmi's Trajectory</h4>
+                <p class="quote">"The personalized attention completely reshaped my academic approach."</p>
+            </div>
+            <div class="test-card reveal delay-1">
+                <div class="video-frame">
+                    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Devananda's Experience" allowfullscreen></iframe>
+                </div>
+                <h4>Devananda's Experience</h4>
+                <p class="quote">"An incredible learning atmosphere where I felt challenged yet supported every single day."</p>
+            </div>
+            <div class="test-card reveal delay-2">
+                <div class="video-frame">
+                    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Raza's Progress" allowfullscreen></iframe>
+                </div>
+                <h4>Raza's Progress</h4>
+                <p class="quote">"The clarity in target mapping helped me hit milestones faster than I thought possible."</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Google Reviews -->
+<section class="reviews-section" id="reviews">
+    <div class="container">
+        <div class="section-head reveal">
+            <div class="eyebrow">Google Reviews</div>
+            <h2 class="section-title">Trusted by our community.</h2>
+            <p class="section-sub">See what students and parents are saying about their experience with A.S. Philos NexGen.</p>
+        </div>
+        
+        <div class="review-grid" id="googleReviewsGrid"></div>
+        
+        <div class="reveal delay-3" style="text-align: center; margin-top: 48px;">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn-ghost" style="justify-content: center;">
+                Read all reviews on Google ›
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- INTERACTIVE INTAKE PORTAL (ARABESQUE PATTERN) -->
+<section class="admissions-section reveal arabesque-pattern" id="admissions">
+    <div class="container">
+        
+        <div class="section-head reveal">
+            <div class="eyebrow">Intake Portal</div>
+            <h2 class="section-title">Architect Your Future.</h2>
+            <p class="section-sub">Select your primary objective below to securely configure your application.</p>
+        </div>
+
+        <div class="portal-card reveal delay-1">
+            <h3 class="portal-title">Step 1: Select Your Pathway</h3>
+            
+            <div class="service-grid" id="serviceSelector">
+                <div class="service-option" data-form="homeschool">
+                    <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></div>
+                    <span class="service-label">Home<br>Schooling</span>
+                </div>
+                <div class="service-option" data-form="english">
+                    <div class="service-icon"><svg viewBox="0 0 24 24"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path></svg></div>
+                    <span class="service-label">Master<br>English</span>
+                </div>
+                <div class="service-option" data-form="exam">
+                    <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></div>
+                    <span class="service-label">Exam<br>Preparation</span>
+                </div>
+                <div class="service-option" data-form="university">
+                    <div class="service-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg></div>
+                    <span class="service-label">University<br>Placements</span>
+                </div>
+                <div class="service-option" data-form="cpd">
+                    <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M22 20v-7.826a4 4 0 0 0-1.253-2.908l-7.373-6.968a2 2 0 0 0-2.748 0L3.253 9.266A4 4 0 0 0 2 12.174V20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2Z"></path><path d="M10 22v-6.574a2 2 0 0 1 2-2h0a2 2 0 0 1 2 2V22"></path></svg></div>
+                    <span class="service-label">School<br>CPD's</span>
+                </div>
+            </div>
+
+            <div class="dynamic-form-wrap" id="dynamicFormArea">
+                <div class="form-section-title" id="formDynamicTitle">Step 2: Enter Details</div>
+                
+                <form id="mainAdmissionForm">
+                    <div class="form-grid">
+                        
+                        <div class="input-group">
+                            <input type="text" class="modern-input" placeholder="Full Name" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" class="modern-input" placeholder="Email Address" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="tel" class="modern-input" placeholder="Contact Number" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="text" class="modern-input" placeholder="Nationality" required>
+                        </div>
+
+                        <div class="conditional-fields" id="fields-english">
+                            <div class="input-group">
+                                <select class="modern-input modern-select" required>
+                                    <option value="" disabled selected hidden>Programme Focus</option>
+                                    <option value="spoken">Spoken English</option>
+                                    <option value="business">Business English</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <select class="modern-input modern-select" required>
+                                    <option value="" disabled selected hidden>Current Level</option>
+                                    <option value="beginner">Beginner</option>
+                                    <option value="intermediate">Intermediate</option>
+                                    <option value="advanced">Advanced</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="conditional-fields" id="fields-exam">
+                            <div class="input-group form-full">
+                                <select class="modern-input modern-select" required>
+                                    <option value="" disabled selected hidden>Select Target Exam</option>
+                                    <option value="toefl">TOEFL</option>
+                                    <option value="ielts">IELTS</option>
+                                    <option value="pte">PTE Academic</option>
+                                    <option value="duolingo">Duolingo English Test</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="conditional-fields" id="fields-university">
+                            <div class="input-group form-full">
+                                <input type="text" class="modern-input" placeholder="Target Placement Country (e.g. UK, Canada)" required>
+                            </div>
+                        </div>
+
+                        <div class="conditional-fields" id="fields-cpd">
+                            <div class="input-group form-full">
+                                <input type="text" class="modern-input" placeholder="School or Institution Name" required>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-submit">Submit Application</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-skyline">
+        <svg viewBox="0 0 1000 400" preserveAspectRatio="xMidYMax meet" style="width: 100%; height: 100%;" fill="currentColor">
+            <rect x="-2000" y="390" width="5000" height="10"/>
+            <use href="#dubai-skyline-path"></use>
+        </svg>
+    </div>
+
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h5>A.S. Philos NexGen</h5>
+                <p style="margin-top: 12px; line-height: 1.6;">Mapping human potential safely into world-class performance metrics.</p>
+            </div>
+            <div class="footer-col">
+                <h5>Platform</h5>
+                <ul>
+                    <li><a href="#features">Ecosystem</a></li>
+                    <li><a href="#curriculum">Curricula Matrix</a></li>
+                    <li><a href="#admissions">Intake Portal</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Integrations</h5>
+                <ul>
+                    <li><a href="#">Home Schooling</a></li>
+                    <li><a href="#">Language Optimizer</a></li>
+                    <li><a href="#">University Hub</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Contact</h5>
+                <ul>
+                    <li>Lootah Building, Al Qusais 4, Dubai</li>
+                    <li>+971 58 255 7887</li>
+                    <li>info@philosnexgenuae.ae</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>Copyright © 2026 A.S. Philos NexGen Learning UAE. All rights reserved.</p>
+            <p>Affiliated with British Council</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Link to external JavaScript file -->
+<script src="script.js"></script>
+</body>
+</html>
